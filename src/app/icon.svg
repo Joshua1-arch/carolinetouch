@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="ct-bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#537553" />
+      <stop offset="55%" stop-color="#394f39" />
+      <stop offset="100%" stop-color="#243124" />
+    </linearGradient>
+    <linearGradient id="ct-gold" x1="176" y1="370" x2="336" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#efe3ca" />
+      <stop offset="100%" stop-color="#d7c299" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded emblem base -->
+  <rect x="16" y="16" width="480" height="480" rx="116" fill="url(#ct-bg)" />
+  <rect x="34" y="34" width="444" height="444" rx="98" stroke="#c5d6c5" stroke-opacity="0.28" stroke-width="4" />
+
+  <!-- Botanical lotus petals -->
+  <path
+    d="M256 96C296 154 296 222 256 268C216 222 216 154 256 96Z"
+    fill="#f4f7f4"
+  />
+  <path
+    d="M242 266C184 254 140 208 132 148C190 160 230 204 242 266Z"
+    fill="#e3ebe3"
+  />
+  <path
+    d="M270 266C328 254 372 208 380 148C322 160 282 204 270 266Z"
+    fill="#e3ebe3"
+  />
+
+  <!-- Cradling touch arcs -->
+  <path
+    d="M120 282C164 334 214 352 256 352C298 352 348 334 392 282"
+    stroke="#f4f7f4"
+    stroke-width="24"
+    stroke-linecap="round"
+  />
+  <path
+    d="M178 380C208 404 234 414 256 414C278 414 304 404 334 380"
+    stroke="url(#ct-gold)"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+</svg>

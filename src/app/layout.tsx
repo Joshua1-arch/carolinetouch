@@ -14,15 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Caroline Touch",
-  description: "Book your relaxing massage session today.",
-  icons: {
-    icon: [
-      { url: '/massae.png?v=1', href: '/massae.png?v=1' },
-    ],
-    apple: [
-      { url: '/massae.png?v=1' },
-    ],
-  },
+  description: "Book your relaxing massage session with Caroline Touch.",
 };
 
 export default function RootLayout({

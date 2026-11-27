@@ -12,6 +12,7 @@ import {
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 import { createBooking } from '@/actions/createBooking';
+import { BrandLogo } from '@/components/BrandLogo';
 
 // --- Utility for Tailwind ---
 function cn(...inputs: ClassValue[]) {
@@ -307,6 +308,9 @@ export default function BookingPage() {
 
         {/* Header / Brand Info */}
         <div className="text-center space-y-4 mb-10">
+          <div className="flex justify-center">
+            <BrandLogo size={64} className="shadow-lg shadow-sage-200/70 rounded-2xl" />
+          </div>
           <div className="inline-block p-1 px-3 rounded-full bg-sage-100 text-sage-700 text-xs font-semibold tracking-wider uppercase mb-2">
             Professional Massage Therapy
           </div>

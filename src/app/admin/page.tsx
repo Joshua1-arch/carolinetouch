@@ -2,8 +2,9 @@ import { Suspense } from 'react';
 import dbConnect from '@/lib/db';
 import Booking from '@/models/Booking';
 import { BookingRow } from '@/components/BookingRow';
+import { BrandLogo } from '@/components/BrandLogo';
 import {
-    Users, Calendar, Activity, DollarSign, Search, Filter
+    Users, Calendar, DollarSign, Search, Filter
 } from 'lucide-react';
 
 export const dynamic = 'force-dynamic';
@@ -49,9 +50,9 @@ export default async function AdminPage() {
             <header className="bg-white border-b border-slate-200 sticky top-0 z-10 w-full">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div>
-                        <h1 className="text-2xl font-bold text-slate-800 tracking-tight flex items-center gap-2">
-                            <Activity className="text-sage-600" />
-                            Admin Dashboard
+                        <h1 className="text-2xl font-bold text-slate-800 tracking-tight flex items-center gap-3">
+                            <BrandLogo size={34} className="shadow-sm rounded-lg shrink-0" />
+                            <span>Caroline Touch <span className="text-sage-600 font-semibold">Admin</span></span>
                         </h1>
                         <p className="text-sm text-slate-500 mt-1">Manage appointments and track revenue.</p>
                     </div>
