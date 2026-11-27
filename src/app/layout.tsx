@@ -1,0 +1,42 @@
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  title: "Caroline Touch",
+  description: "Book your relaxing massage session today.",
+  icons: {
+    icon: [
+      { url: '/massae.png?v=1', href: '/massae.png?v=1' },
+    ],
+    apple: [
+      { url: '/massae.png?v=1' },
+    ],
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased font-sans text-slate-800 bg-slate-50`}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}
